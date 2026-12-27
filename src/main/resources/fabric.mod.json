@@ -1,0 +1,41 @@
+{
+	"schemaVersion": 1,
+	"id": "livable-world",
+	"version": "${version}",
+	"name": "Livable World",
+	"description": "Livable World is a mod about creating and encouraging reactions and interactions between mobs and their environment.",
+	"authors": [
+		"Sneaky (aka Swordsman300)"
+	],
+	"contact": {
+		"homepage": "https://fabricmc.net/",
+		"sources": "https://github.com/FabricMC/fabric-example-mod"
+	},
+	"license": "CC0-1.0",
+	"icon": "assets/livable-world/icon.png",
+	"environment": "*",
+	"entrypoints": {
+		"main": [
+			"sneaky.livable_world.LivableWorld"
+		],
+		"client": [
+			"sneaky.livable_world.client.LivableWorldClient"
+		],
+		"fabric-datagen": [
+			"sneaky.livable_world.client.LivableWorldDataGenerator"
+		]
+	},
+	"mixins": [
+		"livable-world.mixins.json",
+		{
+			"config": "livable-world.client.mixins.json",
+			"environment": "client"
+		}
+	],
+	"depends": {
+		"fabricloader": ">=0.20.1",
+		"minecraft": "~1.21.1",
+		"java": ">=21",
+		"fabric-api": "*"
+	}
+}
